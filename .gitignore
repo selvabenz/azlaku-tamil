@@ -7,3 +7,4 @@ master_ufo/
 instance_ufo/
 *.bak
 .DS_Store
+dist/
