@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azlaku Tamil — proof sheet</title>
+<style>
+@font-face{font-family:"Azlaku Tamil";src:url(fonts/AzlakuTamil[wdth,wght].woff2) format("woff2");font-weight:400 700;font-stretch:80% 100%;font-style:normal;font-display:swap}
+@font-face{font-family:"Azlaku Tamil";src:url(fonts/AzlakuTamil-Italic[wdth,wght].woff2) format("woff2");font-weight:400 700;font-stretch:80% 100%;font-style:italic;font-display:swap}
+
+:root{--ink:#1c1b19;--paper:#faf7f1;--rule:#d9d2c4;--accent:#9a3b1f;--muted:#6b6558}
+@media (prefers-color-scheme:dark){:root{--ink:#efe9dd;--paper:#171614;--rule:#3a372f;--accent:#e58a63;--muted:#a39c8c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Azlaku Tamil",system-ui,sans-serif;line-height:1.75;font-size:18px}
+main{max-width:1180px;margin:0 auto;padding:32px 24px 96px}
+a{color:var(--accent)}
+h1{font-size:clamp(44px,9vw,104px);line-height:1.25;margin:.2em 0 0;font-weight:700;text-wrap:balance}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:56px 0 12px;border-top:1px solid var(--rule);padding-top:14px}
+.lede{font-size:clamp(20px,2.6vw,28px);line-height:1.7;max-width:34em}
+.narrow{font-stretch:80%}.bold{font-weight:700}.it{font-style:italic}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}}
+.cap{font-size:13px;color:var(--muted);letter-spacing:.04em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:28px;line-height:1.9}
+td,th{padding:2px 12px;border-bottom:1px solid var(--rule);white-space:nowrap;text-align:left}
+th{font-size:12px;color:var(--muted);font-weight:400}
+.big{font-size:clamp(30px,5vw,56px);line-height:1.8}
+.ss01{font-feature-settings:"ss01"}
+.styles div{font-size:clamp(24px,3.6vw,40px);line-height:1.9;border-bottom:1px solid var(--rule)}
+.styles small{font:400 12px system-ui,sans-serif;color:var(--muted);display:block;line-height:1;padding-top:10px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:16px}
+code{font:14px ui-monospace,Consolas,monospace;background:color-mix(in srgb,var(--ink) 8%,transparent);padding:1px 5px;border-radius:4px}
+input[type=range]{width:220px;vertical-align:middle}
+.tester{font-size:44px;line-height:1.8;border:1px solid var(--rule);border-radius:8px;padding:18px 22px;outline:none;min-height:3em}
+.controls{display:flex;gap:22px;flex-wrap:wrap;align-items:center;font:14px system-ui,sans-serif;color:var(--muted);margin:10px 0}
+</style>
+</head>
+<body><main>
+<nav><a href="index.html">← Specimen</a><a href="https://github.com/selvabenz/azlaku-tamil">GitHub</a></nav>
+<h1>அழகுத் தமிழ் · Proof</h1>
+<p class="lede">Straight (0°) beside Italic (9.5°) for every consonant × vowel sign, both ஸ்ரீ input sequences, the classical alternates and mixed Tamil–English text. This page is shaped by your browser; the PNG proofs in <code>proofs/</code> are rasterised from HarfBuzz output.</p>
+<h2>Regular: consonant × vowel sign</h2>
+<div class="pair"><div><div class="cap">Straight 0°</div><div class="scroll"><table class=""><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div><div><div class="cap">Italic 9.5°</div><div class="scroll"><table class=" it"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div></div>
+<h2>Bold: consonant × vowel sign</h2>
+<div class="pair"><div><div class="cap">Straight 0°</div><div class="scroll"><table class="bold"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div><div><div class="cap">Italic 9.5°</div><div class="scroll"><table class="bold it"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div></div>
+<h2>Narrow: consonant × vowel sign</h2>
+<div class="pair"><div><div class="cap">Straight 0°</div><div class="scroll"><table class="narrow"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div><div><div class="cap">Italic 9.5°</div><div class="scroll"><table class="narrow it"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div></div>
+<h2>Narrow Bold: consonant × vowel sign</h2>
+<div class="pair"><div><div class="cap">Straight 0°</div><div class="scroll"><table class="narrow bold"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div><div><div class="cap">Italic 9.5°</div><div class="scroll"><table class="narrow bold it"><tr><th></th><th>base</th><th>◌்</th><th>◌ா</th><th>◌ி</th><th>◌ீ</th><th>◌ு</th><th>◌ூ</th><th>◌ெ</th><th>◌ே</th><th>◌ை</th><th>◌ொ</th><th>◌ோ</th><th>◌ௌ</th></tr>
+<tr><th>U+0B95</th><td>க</td><td>க்</td><td>கா</td><td>கி</td><td>கீ</td><td>கு</td><td>கூ</td><td>கெ</td><td>கே</td><td>கை</td><td>கொ</td><td>கோ</td><td>கௌ</td></tr>
+<tr><th>U+0B99</th><td>ங</td><td>ங்</td><td>ஙா</td><td>ஙி</td><td>ஙீ</td><td>ஙு</td><td>ஙூ</td><td>ஙெ</td><td>ஙே</td><td>ஙை</td><td>ஙொ</td><td>ஙோ</td><td>ஙௌ</td></tr>
+<tr><th>U+0B9A</th><td>ச</td><td>ச்</td><td>சா</td><td>சி</td><td>சீ</td><td>சு</td><td>சூ</td><td>செ</td><td>சே</td><td>சை</td><td>சொ</td><td>சோ</td><td>சௌ</td></tr>
+<tr><th>U+0B9E</th><td>ஞ</td><td>ஞ்</td><td>ஞா</td><td>ஞி</td><td>ஞீ</td><td>ஞு</td><td>ஞூ</td><td>ஞெ</td><td>ஞே</td><td>ஞை</td><td>ஞொ</td><td>ஞோ</td><td>ஞௌ</td></tr>
+<tr><th>U+0B9F</th><td>ட</td><td>ட்</td><td>டா</td><td>டி</td><td>டீ</td><td>டு</td><td>டூ</td><td>டெ</td><td>டே</td><td>டை</td><td>டொ</td><td>டோ</td><td>டௌ</td></tr>
+<tr><th>U+0BA3</th><td>ண</td><td>ண்</td><td>ணா</td><td>ணி</td><td>ணீ</td><td>ணு</td><td>ணூ</td><td>ணெ</td><td>ணே</td><td>ணை</td><td>ணொ</td><td>ணோ</td><td>ணௌ</td></tr>
+<tr><th>U+0BA4</th><td>த</td><td>த்</td><td>தா</td><td>தி</td><td>தீ</td><td>து</td><td>தூ</td><td>தெ</td><td>தே</td><td>தை</td><td>தொ</td><td>தோ</td><td>தௌ</td></tr>
+<tr><th>U+0BA8</th><td>ந</td><td>ந்</td><td>நா</td><td>நி</td><td>நீ</td><td>நு</td><td>நூ</td><td>நெ</td><td>நே</td><td>நை</td><td>நொ</td><td>நோ</td><td>நௌ</td></tr>
+<tr><th>U+0BAA</th><td>ப</td><td>ப்</td><td>பா</td><td>பி</td><td>பீ</td><td>பு</td><td>பூ</td><td>பெ</td><td>பே</td><td>பை</td><td>பொ</td><td>போ</td><td>பௌ</td></tr>
+<tr><th>U+0BAE</th><td>ம</td><td>ம்</td><td>மா</td><td>மி</td><td>மீ</td><td>மு</td><td>மூ</td><td>மெ</td><td>மே</td><td>மை</td><td>மொ</td><td>மோ</td><td>மௌ</td></tr>
+<tr><th>U+0BAF</th><td>ய</td><td>ய்</td><td>யா</td><td>யி</td><td>யீ</td><td>யு</td><td>யூ</td><td>யெ</td><td>யே</td><td>யை</td><td>யொ</td><td>யோ</td><td>யௌ</td></tr>
+<tr><th>U+0BB0</th><td>ர</td><td>ர்</td><td>ரா</td><td>ரி</td><td>ரீ</td><td>ரு</td><td>ரூ</td><td>ரெ</td><td>ரே</td><td>ரை</td><td>ரொ</td><td>ரோ</td><td>ரௌ</td></tr>
+<tr><th>U+0BB2</th><td>ல</td><td>ல்</td><td>லா</td><td>லி</td><td>லீ</td><td>லு</td><td>லூ</td><td>லெ</td><td>லே</td><td>லை</td><td>லொ</td><td>லோ</td><td>லௌ</td></tr>
+<tr><th>U+0BB5</th><td>வ</td><td>வ்</td><td>வா</td><td>வி</td><td>வீ</td><td>வு</td><td>வூ</td><td>வெ</td><td>வே</td><td>வை</td><td>வொ</td><td>வோ</td><td>வௌ</td></tr>
+<tr><th>U+0BB4</th><td>ழ</td><td>ழ்</td><td>ழா</td><td>ழி</td><td>ழீ</td><td>ழு</td><td>ழூ</td><td>ழெ</td><td>ழே</td><td>ழை</td><td>ழொ</td><td>ழோ</td><td>ழௌ</td></tr>
+<tr><th>U+0BB3</th><td>ள</td><td>ள்</td><td>ளா</td><td>ளி</td><td>ளீ</td><td>ளு</td><td>ளூ</td><td>ளெ</td><td>ளே</td><td>ளை</td><td>ளொ</td><td>ளோ</td><td>ளௌ</td></tr>
+<tr><th>U+0BB1</th><td>ற</td><td>ற்</td><td>றா</td><td>றி</td><td>றீ</td><td>று</td><td>றூ</td><td>றெ</td><td>றே</td><td>றை</td><td>றொ</td><td>றோ</td><td>றௌ</td></tr>
+<tr><th>U+0BA9</th><td>ன</td><td>ன்</td><td>னா</td><td>னி</td><td>னீ</td><td>னு</td><td>னூ</td><td>னெ</td><td>னே</td><td>னை</td><td>னொ</td><td>னோ</td><td>னௌ</td></tr>
+<tr><th>U+0B9C</th><td>ஜ</td><td>ஜ்</td><td>ஜா</td><td>ஜி</td><td>ஜீ</td><td>ஜு</td><td>ஜூ</td><td>ஜெ</td><td>ஜே</td><td>ஜை</td><td>ஜொ</td><td>ஜோ</td><td>ஜௌ</td></tr>
+<tr><th>U+0BB6</th><td>ஶ</td><td>ஶ்</td><td>ஶா</td><td>ஶி</td><td>ஶீ</td><td>ஶு</td><td>ஶூ</td><td>ஶெ</td><td>ஶே</td><td>ஶை</td><td>ஶொ</td><td>ஶோ</td><td>ஶௌ</td></tr>
+<tr><th>U+0BB7</th><td>ஷ</td><td>ஷ்</td><td>ஷா</td><td>ஷி</td><td>ஷீ</td><td>ஷு</td><td>ஷூ</td><td>ஷெ</td><td>ஷே</td><td>ஷை</td><td>ஷொ</td><td>ஷோ</td><td>ஷௌ</td></tr>
+<tr><th>U+0BB8</th><td>ஸ</td><td>ஸ்</td><td>ஸா</td><td>ஸி</td><td>ஸீ</td><td>ஸு</td><td>ஸூ</td><td>ஸெ</td><td>ஸே</td><td>ஸை</td><td>ஸொ</td><td>ஸோ</td><td>ஸௌ</td></tr>
+<tr><th>U+0BB9</th><td>ஹ</td><td>ஹ்</td><td>ஹா</td><td>ஹி</td><td>ஹீ</td><td>ஹு</td><td>ஹூ</td><td>ஹெ</td><td>ஹே</td><td>ஹை</td><td>ஹொ</td><td>ஹோ</td><td>ஹௌ</td></tr>
+<tr><th>conj.</th><td>க்ஷ</td><td>க்ஷ்</td><td>க்ஷா</td><td>க்ஷி</td><td>க்ஷீ</td><td>க்ஷு</td><td>க்ஷூ</td><td>க்ஷெ</td><td>க்ஷே</td><td>க்ஷை</td><td>க்ஷொ</td><td>க்ஷோ</td><td>க்ஷௌ</td></tr></table></div></div></div>
+<h2>ஸ்ரீ: both input sequences, and க்ஷ</h2>
+<p class="big ">ஸ்ரீ <span class="cap">ஸ + ் + ர + ீ</span> &nbsp; ஶ்ரீ <span class="cap">ஶ + ் + ர + ீ</span> &nbsp; க்ஷ க்ஷி க்ஷீ க்ஷு க்ஷூ க்ஷ் &nbsp; க்&zwnj;ஷ <span class="cap">with ZWNJ</span></p>
+<p class="big it">ஸ்ரீ <span class="cap">ஸ + ் + ர + ீ</span> &nbsp; ஶ்ரீ <span class="cap">ஶ + ் + ர + ீ</span> &nbsp; க்ஷ க்ஷி க்ஷீ க்ஷு க்ஷூ க்ஷ் &nbsp; க்&zwnj;ஷ <span class="cap">with ZWNJ</span></p>
+<h2>Reformed (default) and classical (ss01 / hist)</h2>
+<div class="pair big "><div><div class="cap">default</div>ணா றா னா ணை னை லை ளை ணொ றோ னொ</div><div class="ss01"><div class="cap">font-feature-settings: "ss01"</div>ணா றா னா ணை னை லை ளை ணொ றோ னொ</div></div>
+<div class="pair big it"><div><div class="cap">default</div>ணா றா னா ணை னை லை ளை ணொ றோ னொ</div><div class="ss01"><div class="cap">font-feature-settings: "ss01"</div>ணா றா னா ணை னை லை ளை ணொ றோ னொ</div></div>
+<h2>Vowels, numerals and signs</h2>
+<p class="big " style="font-size:34px">அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ<br>௦ ௧ ௨ ௩ ௪ ௫ ௬ ௭ ௮ ௯ ௰ ௱ ௲   ௳ ௴ ௵ ௶ ௷ ௸ ௹ ௺ ௐ<br>◌் ◌ஂ க் ங் ஞ் ட் ண் ழ் ற் ன்</p>
+<p class="big it" style="font-size:34px">அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ<br>௦ ௧ ௨ ௩ ௪ ௫ ௬ ௭ ௮ ௯ ௰ ௱ ௲   ௳ ௴ ௵ ௶ ௷ ௸ ௹ ௺ ௐ<br>◌் ◌ஂ க் ங் ஞ் ட் ண் ழ் ற் ன்</p>
+<p class="big bold" style="font-size:34px">அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ<br>௦ ௧ ௨ ௩ ௪ ௫ ௬ ௭ ௮ ௯ ௰ ௱ ௲   ௳ ௴ ௵ ௶ ௷ ௸ ௹ ௺ ௐ<br>◌் ◌ஂ க் ங் ஞ் ட் ண் ழ் ற் ன்</p>
+<p class="big bold it" style="font-size:34px">அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ ஃ<br>௦ ௧ ௨ ௩ ௪ ௫ ௬ ௭ ௮ ௯ ௰ ௱ ௲   ௳ ௴ ௵ ௶ ௷ ௸ ௹ ௺ ௐ<br>◌் ◌ஂ க் ங் ஞ் ட் ண் ழ் ற் ன்</p>
+<h2>Mixed Tamil–English paragraphs</h2>
+<div class="pair"><div class=""><div class="cap">Regular</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class=" it"><div class="cap">Regular Italic</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+<div class="pair"><div class="bold"><div class="cap">Bold</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class="bold it"><div class="cap">Bold Italic</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+<div class="pair"><div class="narrow"><div class="cap">Narrow</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class="narrow it"><div class="cap">Narrow Italic</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+<div class="pair"><div class="narrow bold"><div class="cap">Narrow Bold</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class="narrow bold it"><div class="cap">Narrow Bold Italic</div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+<h2>Small sizes</h2>
+<div class="pair" style="font-size:11px"><div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class="it"><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+<div class="pair" style="font-size:13px"><div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class="it"><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+<div class="pair" style="font-size:15px"><div><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div><div class="it"><p>யாதும் ஊரே; யாவரும் கேளிர். தீதும் நன்றும் பிறர் தர வாரா. நோதலும் தணிதலும் அவற்றோ ரன்ன.</p><p>அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு. கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.</p><p>Azlaku Tamil (அழகுத் தமிழ்) pairs an upright Tamil with a humanist Latin: “Typography” 2026, ₹1,250.50.</p><p>தமிழ் Unicode எழுத்துரு — OpenType features: akhn, abvs, blws, psts, haln. ஸ்ரீ ரங்கம், க்ஷேத்திரம், ஜூன் 19.</p><p>The quick brown fox jumps over the lazy dog. 0123456789 — விரைவான பழுப்பு நரி சோம்பேறி நாயைத் தாண்டுகிறது.</p></div></div>
+</main></body>
+</html>

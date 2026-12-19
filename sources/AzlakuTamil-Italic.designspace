@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400"/>
+    <axis tag="wdth" name="Width" minimum="80" maximum="100" default="100"/>
+  </axes>
+  <sources>
+    <source filename="masters/AzlakuTamil-RegularItalic.ufo" familyname="Azlaku Tamil" stylename="Italic">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="masters/AzlakuTamil-BoldItalic.ufo" familyname="Azlaku Tamil" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="masters/AzlakuTamil-NarrowRegularItalic.ufo" familyname="Azlaku Tamil" stylename="Narrow Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="80"/>
+      </location>
+    </source>
+    <source filename="masters/AzlakuTamil-NarrowBoldItalic.ufo" familyname="Azlaku Tamil" stylename="Narrow Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="80"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Azlaku Tamil" stylename="Italic" filename="instances/AzlakuTamil-Italic.ufo" postscriptfontname="AzlakuTamil-Italic" stylemapfamilyname="Azlaku Tamil" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance familyname="Azlaku Tamil" stylename="Bold Italic" filename="instances/AzlakuTamil-BoldItalic.ufo" postscriptfontname="AzlakuTamil-BoldItalic" stylemapfamilyname="Azlaku Tamil" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </instance>
+    <instance familyname="Azlaku Tamil" stylename="Narrow Italic" filename="instances/AzlakuTamilNarrow-Italic.ufo" postscriptfontname="AzlakuTamilNarrow-Italic" stylemapfamilyname="Azlaku Tamil Narrow" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Width" xvalue="80"/>
+      </location>
+    </instance>
+    <instance familyname="Azlaku Tamil" stylename="Narrow Bold Italic" filename="instances/AzlakuTamilNarrow-BoldItalic.ufo" postscriptfontname="AzlakuTamilNarrow-BoldItalic" stylemapfamilyname="Azlaku Tamil Narrow" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Width" xvalue="80"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

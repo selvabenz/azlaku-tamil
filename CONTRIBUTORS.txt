@@ -1,0 +1,5 @@
+# People who have contributed to Azlaku Tamil.
+# Add yourself in a pull request: Name (GitHub handle) - what you did
+
+selvabenz - project owner, direction, Tamil review
+Claude (Anthropic) - drawing engine, skeleton drawing, OpenType layout, build pipeline

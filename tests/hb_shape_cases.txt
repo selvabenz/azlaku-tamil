@@ -1,0 +1,16 @@
+# text <TAB> features (or -) <TAB> expected glyph run
+கி	-	uni0B95_uni0BBF
+டீ	-	uni0B9F_uni0BC0
+கூ	-	uni0B95_uni0BC2
+ழூ	-	uni0BB4_uni0BC2
+ஜு	-	uni0B9C_uni0BC1
+க்ஷ	-	uni0B95_uni0BCD_uni0BB7
+ஸ்ரீ	-	uni0BB8_uni0BCD_uni0BB0_uni0BC0
+ஶ்ரீ	-	uni0BB8_uni0BCD_uni0BB0_uni0BC0
+கொ	-	uni0BC6|uni0B95|uni0BBE
+கௌ	-	uni0BC6|uni0B95|uni0BD7
+தமிழ்	-	uni0BA4|uni0BAE_uni0BBF|uni0BB4_uni0BCD
+ணா	-	uni0BA3|uni0BBE
+ணா	ss01	uni0BA3_uni0BBE.hist
+னை	hist	uni0BC8.hist|uni0BA9
+லை	-	uni0BC8|uni0BB2

@@ -1,0 +1,4 @@
+# This is the official list of project authors for copyright purposes.
+# Names are added in the form: Name or Organization <optional contact>
+
+The Azlaku Tamil Project Authors (https://github.com/selvabenz/azlaku-tamil)

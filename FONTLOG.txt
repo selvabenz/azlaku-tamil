@@ -1,0 +1,31 @@
+FONTLOG for Azlaku Tamil (அழகுத் தமிழ்)
+=======================================
+
+This file provides detailed information on the Azlaku Tamil Font Software.
+This information should be distributed along with the Azlaku Tamil fonts and
+any derivative works.
+
+Basic Font Information
+----------------------
+Azlaku Tamil is an original Unicode Tamil typeface family: an upright (0°)
+default with a 9.5° italic companion, in Regular and Bold, Normal and Narrow
+widths. It covers the Tamil block (U+0B80-U+0BFF) and basic Latin.
+
+Every outline is generated from skeleton coordinates written for this project
+(sources/drawing). No outline data from any other font was traced or copied.
+
+ChangeLog
+---------
+19 December 2026 (The Azlaku Tamil Project Authors) Azlaku Tamil version 0.100
+- First public pre-release: 8 static styles, 2 variable fonts (wght, wdth).
+- Tamil shaping: akhn, abvs, blws, psts, haln, abvm, blwm, dist, kern; hist/ss01
+  classical alternates.
+
+Acknowledgements
+----------------
+If you make modifications be sure to add your name (N), email (E), web-address
+(if you have one) (W) and description (D). This list is in alphabetical order.
+
+N: The Azlaku Tamil Project Authors
+W: https://github.com/selvabenz/azlaku-tamil
+D: Original design and engineering

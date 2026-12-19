@@ -1,0 +1,9 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+sources/instances/
+master_ufo/
+instance_ufo/
+*.bak
+.DS_Store

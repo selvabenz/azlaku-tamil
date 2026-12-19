@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0BCD" format="2">
+  <unicode hex="0BCD"/>
+  <anchor x="-253" y="590" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-184" y="732" type="curve" smooth="yes"/>
+      <point x="-184" y="770"/>
+      <point x="-215" y="801"/>
+      <point x="-253" y="801" type="curve" smooth="yes"/>
+      <point x="-291" y="801"/>
+      <point x="-322" y="770"/>
+      <point x="-322" y="732" type="curve" smooth="yes"/>
+      <point x="-322" y="694"/>
+      <point x="-291" y="663"/>
+      <point x="-253" y="663" type="curve" smooth="yes"/>
+      <point x="-215" y="663"/>
+      <point x="-184" y="694"/>
+    </contour>
+  </outline>
+</glyph>
