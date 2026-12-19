@@ -69,7 +69,7 @@ def make_ii(short):
         ax, ay, kind = g.attach
         if kind == "tta":
             g.strokes.append(S([(0, 480, 90), (118, 632, 15), (300, 650, 20), (415, 770, 90), (325, 892, 180),
-                                (228, 800, 270), (302, 724, 0), (358, 782, None, 0.8)], "br", w=0.95))
+                                (228, 800, 270), (302, 724, 0), (358, 782, None, 0.8, 30)], "br", w=0.95))
             g.w = 430
             return g
         if kind == "stem":
@@ -104,22 +104,22 @@ def wrap(x0, y0=75, left=-100, long=False, bar_start=False, over=False):
         if long:
             k = k[:-2] + [(left + 440, 610, 300), (left + 362, 520, 180), (left + 312, 585, 90), (left + 345, 630, None, 0.8)]
     elif long:
-        k += [(left, 370, 90), (left + 72, 568, 0), (left + 140, 500, 270), (left + 72, 432, 180), (left + 28, 492, 80, 0.8)]
+        k += [(left, 370, 90), (left + 72, 568, 0), (left + 140, 500, 270), (left + 72, 432, 180), (left + 28, 492, 80, 0.8, 28)]
     else:
-        k += [(left, 340, 90), (left + 42, 505, 58)]
+        k += [(left, 340, 90), (left + 42, 505, 58, 1, 30)]
     return S(k, "br"), -left
 
 
 def drop(x, top, long=False):
     """Straight descender (பு) / descender with a returning hook (பூ)."""
     if long:
-        return S([(x, top), (x, -62, 270), (x + 78, -152, 0), (x + 160, -78, 90), (x + 118, -8, 150, 0.8)], "br")
+        return S([(x, top), (x, -62, 270), (x + 78, -152, 0), (x + 160, -78, 90), (x + 118, -8, 150, 0.8, 30)], "br")
     return S([(x, top), (x, -150)], "bs")
 
 
 def swoosh(x, long=False):
     """Under-stroke of ணு து நு லு று னு."""
-    return S([(x, 10, 255), (x - 105, -80, 180), (75, -80, 180), (-48, 0, 90), (-36, 66)], "br")
+    return S([(x, 10, 255), (x - 105, -80, 180), (75, -80, 180), (-48, 0, 90), (-36, 66, None, 1, 28)], "br")
 
 
 def make_u(short, long):
@@ -155,9 +155,9 @@ def make_u(short, long):
             left = -205 if long else -112
             k = [(78, 80, 270), (-5, -88, 180), (left, 70, 90)]
             if long:
-                k += [(left, 370, 90), (left + 72, 568, 0), (left + 140, 500, 270), (left + 72, 432, 180), (left + 28, 492, 80, 0.8)]
+                k += [(left, 370, 90), (left + 72, 568, 0), (left + 140, 500, 270), (left + 72, 432, 180), (left + 28, 492, 80, 0.8, 28)]
             else:
-                k += [(left, 340, 90), (left + 42, 505, 58)]
+                k += [(left, 340, 90), (left + 42, 505, 58, 1, 30)]
             g.strokes.append(S(k, "br"))
             return shift(g, -left)
         if short == "lla":
@@ -229,7 +229,7 @@ def _old_aa(short):
             g.strokes = g.strokes[:-1] + [stem(g.w, T, 60, "sb")]
             x = g.w
         g.strokes.append(S([(x, 110, 270), (x + 20, -30, 285), (x + 130, -118, 0), (x + 232, -20, 90),
-                            (x + 150, 78, 180), (x + 78, 10, 262), (x + 96, -60, None, 0.8)], "br"))
+                            (x + 150, 78, 180), (x + 78, 10, 262), (x + 96, -60, None, 0.8, 28)], "br"))
         g.w = x + 200
         g.rsb = 52
         return g
@@ -246,9 +246,9 @@ for _s in ("nna", "rra", "nnna"):
 def ai_hist(m):
     """The old 'elephant trunk' ை used before ண ன ல ள."""
     g = G(w=420, lsb=54, rsb=32)
-    g.strokes = [S([(150, 300, None, 0.78), (205, 372, 0, 0.9), (262, 262, 270), (150, 150, 180), (30, 290, 90),
+    g.strokes = [S([(150, 300, None, 0.78, 30), (205, 372, 0, 0.9), (262, 262, 270), (150, 150, 180), (30, 290, 90),
                     (30, 430, 90), (190, 600, 25), (330, 690, 0), (420, 600, 270), (350, 505, 180), (290, 560, 90),
-                    (330, 612, None, 0.8)], "rr")]
+                    (330, 612, None, 0.8, 28)], "rr")]
     return g
 
 

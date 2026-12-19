@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="macronbelowcomb" format="2">
   <unicode hex="0331"/>
-  <anchor x="-193" y="4" name="_bottom"/>
+  <anchor x="-198" y="-10" name="_bottom"/>
   <outline>
     <contour>
-      <point x="-286" y="-67" type="curve" smooth="yes"/>
-      <point x="-309" y="-67"/>
-      <point x="-328" y="-80"/>
-      <point x="-328" y="-96" type="curve" smooth="yes"/>
-      <point x="-328" y="-112"/>
-      <point x="-309" y="-125"/>
-      <point x="-286" y="-125" type="curve" smooth="yes"/>
-      <point x="-255" y="-125"/>
-      <point x="-224" y="-125"/>
-      <point x="-193" y="-125" type="curve" smooth="yes"/>
-      <point x="-162" y="-125"/>
-      <point x="-132" y="-125"/>
-      <point x="-101" y="-125" type="curve" smooth="yes"/>
-      <point x="-77" y="-125"/>
-      <point x="-58" y="-112"/>
-      <point x="-58" y="-96" type="curve" smooth="yes"/>
-      <point x="-58" y="-80"/>
-      <point x="-77" y="-67"/>
-      <point x="-101" y="-67" type="curve" smooth="yes"/>
-      <point x="-132" y="-67"/>
-      <point x="-162" y="-67"/>
-      <point x="-193" y="-67" type="curve" smooth="yes"/>
-      <point x="-224" y="-67"/>
-      <point x="-255" y="-67"/>
+      <point x="-292" y="-93" type="curve" smooth="yes"/>
+      <point x="-319" y="-93"/>
+      <point x="-339" y="-100"/>
+      <point x="-339" y="-110" type="curve" smooth="yes"/>
+      <point x="-339" y="-120"/>
+      <point x="-319" y="-127"/>
+      <point x="-292" y="-127" type="curve" smooth="yes"/>
+      <point x="-261" y="-127"/>
+      <point x="-229" y="-127"/>
+      <point x="-198" y="-127" type="curve" smooth="yes"/>
+      <point x="-166" y="-127"/>
+      <point x="-135" y="-127"/>
+      <point x="-103" y="-127" type="curve" smooth="yes"/>
+      <point x="-77" y="-127"/>
+      <point x="-56" y="-120"/>
+      <point x="-56" y="-110" type="curve" smooth="yes"/>
+      <point x="-56" y="-100"/>
+      <point x="-77" y="-93"/>
+      <point x="-103" y="-93" type="curve" smooth="yes"/>
+      <point x="-135" y="-93"/>
+      <point x="-166" y="-93"/>
+      <point x="-198" y="-93" type="curve" smooth="yes"/>
+      <point x="-229" y="-93"/>
+      <point x="-261" y="-93"/>
     </contour>
   </outline>
 </glyph>

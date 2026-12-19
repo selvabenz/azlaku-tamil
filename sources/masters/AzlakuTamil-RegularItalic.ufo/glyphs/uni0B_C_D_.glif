@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0BCD" format="2">
   <unicode hex="0BCD"/>
-  <anchor x="-121" y="603" name="_top"/>
+  <anchor x="-119" y="615" name="_top"/>
   <outline>
     <contour>
-      <point x="-47" y="745" type="curve" smooth="yes"/>
-      <point x="-47" y="773"/>
-      <point x="-69" y="795"/>
-      <point x="-97" y="795" type="curve" smooth="yes"/>
-      <point x="-125" y="795"/>
-      <point x="-148" y="773"/>
-      <point x="-148" y="745" type="curve" smooth="yes"/>
-      <point x="-148" y="717"/>
-      <point x="-125" y="695"/>
-      <point x="-97" y="695" type="curve" smooth="yes"/>
-      <point x="-69" y="695"/>
-      <point x="-47" y="717"/>
+      <point x="-41" y="757" type="curve" smooth="yes"/>
+      <point x="-41" y="787"/>
+      <point x="-65" y="811"/>
+      <point x="-95" y="811" type="curve" smooth="yes"/>
+      <point x="-125" y="811"/>
+      <point x="-150" y="787"/>
+      <point x="-150" y="757" type="curve" smooth="yes"/>
+      <point x="-150" y="727"/>
+      <point x="-125" y="703"/>
+      <point x="-95" y="703" type="curve" smooth="yes"/>
+      <point x="-65" y="703"/>
+      <point x="-41" y="727"/>
     </contour>
   </outline>
 </glyph>

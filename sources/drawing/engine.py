@@ -187,10 +187,10 @@ class Master:
 def make_masters():
     out = {}
     base = [
-        ("Regular", dict(a=37, b=27, sx=1.0, sb=1.0, thin=1.0, wght=400, wdth=100)),
-        ("Bold", dict(a=60, b=40, sx=1.10, sb=0.85, thin=1.5, wght=700, wdth=100)),
-        ("NarrowRegular", dict(a=35, b=24.5, sx=0.74, sb=0.80, thin=1.0, wght=400, wdth=80)),
-        ("NarrowBold", dict(a=50, b=34, sx=0.84, sb=0.68, thin=1.7, wght=700, wdth=80)),
+        ("Regular", dict(a=43, b=15, sx=1.0, sb=1.0, thin=1.0, wght=400, wdth=100)),
+        ("Bold", dict(a=66, b=23, sx=1.12, sb=0.85, thin=1.5, wght=700, wdth=100)),
+        ("NarrowRegular", dict(a=39, b=14, sx=0.76, sb=0.80, thin=1.0, wght=400, wdth=80)),
+        ("NarrowBold", dict(a=55, b=20, sx=0.86, sb=0.68, thin=1.7, wght=700, wdth=80)),
     ]
     for name, kw in base:
         out[name] = Master(name=name, **kw)
@@ -367,12 +367,16 @@ def expand(stroke: S, m: Master, zone: str, xf):
         return [(Lp, Lp + kk * E, tip + kk * (Lp - P), tip),
                 (tip, tip + kk * (Rp - P), Rp + kk * E, Rp)]
 
+    balls = []
+    for kn in stroke.knots:
+        if len(kn) > 4 and kn[4]:
+            balls.append(dot_contour(Dot(kn[0], kn[1], kn[4]), m, xf))
     first, last = pieces[0], pieces[-1]
     contour = list(left)
     contour += cap(last[0], 1, last[2], stroke.caps[1], +1)
     contour += rrev
     contour += cap(first[0], 0, first[1], stroke.caps[0], -1)
-    return [[_rev(s) for s in reversed(contour)]]
+    return [[_rev(s) for s in reversed(contour)]] + balls
 
 
 def _rev(s):
@@ -381,7 +385,7 @@ def _rev(s):
 
 def dot_contour(dot: Dot, m: Master, xf):
     X, Y, _, _ = xf(dot.x, dot.y)
-    f = (m.a / REF_A) ** 0.62
+    f = (m.a / REF_A) ** 0.45
     rx = dot.r * f * (0.9 if m.wdth < 100 else 1.0)
     ry = (dot.ry or dot.r) * f
     c = complex(X, Y)
