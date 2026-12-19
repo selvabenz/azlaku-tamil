@@ -79,6 +79,23 @@ Classical forms in CSS:
 
 1000 units per em. Ascender 980, descender −340, line gap 0, identical in `hhea`, `OS/2` typo and `OS/2` win, with `USE_TYPO_METRICS` set. The tallest ink (டீ) reaches 920 and the deepest (ஆ) −238, so nothing clips in browsers, Word or PDF.
 
+## Using it in Microsoft Word
+
+Word keeps two fonts for every piece of text: one for Latin and one for "complex scripts", which includes Tamil. Choosing a font in the Home ribbon usually changes only the Latin one, so Tamil text stays in Nirmala UI or Latha. This happens with every Tamil font, including Microsoft's Nirmala UI, not just Azlaku Tamil.
+
+To apply Azlaku Tamil to Tamil text:
+
+1. Select the text.
+2. Press **Ctrl+D** to open the **Font** dialog.
+3. Under **Complex scripts**, set **Font** to **Azlaku Tamil**. Set the Latin font to Azlaku Tamil too if you want matching English.
+4. Click **OK**. To use it in every new document, click **Set As Default** first.
+
+If the dialog has no *Complex scripts* section, add Tamil under **File → Options → Language → Office authoring languages and proofing**, then restart Word.
+
+Install all eight static fonts from `fonts/ttf` so that Word's **B** and **I** buttons use the real Bold and Italic, not a computer-generated imitation. Don't install the variable fonts alongside them on Windows, because both sets use the same family name.
+
+Checked in Word for Microsoft 365 on Windows 11: with the Complex scripts font set, Word shapes கு, கூ, டி, ஸ்ரீ, கொ and puḷḷi (த்) correctly and embeds the font in exported PDFs.
+
 ## Using the web fonts
 
 ```css
@@ -143,7 +160,7 @@ The tests shape with HarfBuzz through `uharfbuzz`. If the `hb-shape` command is 
 - **Monoline feel.** Stroke contrast is gentle and all terminals are rounded.
 - **Spacing is rule-based** with a small set of kerning pairs. Figures in the Narrow styles are too widely spaced.
 - **No TrueType hinting.** Rendering relies on the system rasteriser, which is fine on macOS, modern Windows (DirectWrite) and high-density screens, and softer on old low-resolution Windows GDI.
-- **Tested with HarfBuzz only.** DirectWrite (Word) and CoreText use the same OpenType features, but those have not been tested directly.
+- **Limited app testing.** Shaping is tested with HarfBuzz, and spot-checked in Word for Microsoft 365 on Windows. macOS/iOS (CoreText) and InDesign are untested.
 - **Not printed yet.** No press or laser proofs have been made.
 
 Open issues track each of these.
