@@ -70,9 +70,9 @@
     <key>openTypeNameSampleText</key>
     <string>அழகுத் தமிழ் எழுத்துரு</string>
     <key>openTypeNameUniqueID</key>
-    <string>0.200;AZLK;AzlakuTamil-BoldItalic</string>
+    <string>0.300;AZLK;AzlakuTamil-BoldItalic</string>
     <key>openTypeNameVersion</key>
-    <string>Version 0.200</string>
+    <string>Version 0.300</string>
     <key>openTypeOS2Selection</key>
     <array>
       <integer>7</integer>
@@ -116,11 +116,11 @@
     <string>Azlaku Tamil Bold Italic</string>
     <key>postscriptStemSnapH</key>
     <array>
-      <integer>46</integer>
+      <integer>86</integer>
     </array>
     <key>postscriptStemSnapV</key>
     <array>
-      <integer>129</integer>
+      <integer>105</integer>
     </array>
     <key>postscriptUnderlinePosition</key>
     <integer>-150</integer>
@@ -137,7 +137,7 @@
     <key>versionMajor</key>
     <integer>0</integer>
     <key>versionMinor</key>
-    <integer>200</integer>
+    <integer>300</integer>
     <key>xHeight</key>
     <integer>480</integer>
   </dict>

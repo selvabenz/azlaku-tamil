@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="slash" format="2">
-  <advance width="423"/>
+  <advance width="390"/>
   <unicode hex="002F"/>
   <outline>
     <contour>
-      <point x="526" y="684" type="curve"/>
-      <point x="551" y="690"/>
-      <point x="542" y="700"/>
-      <point x="507" y="707" type="curve" smooth="yes"/>
-      <point x="472" y="715"/>
-      <point x="425" y="716"/>
-      <point x="400" y="710" type="curve"/>
-      <point x="333" y="574"/>
-      <point x="265" y="439"/>
-      <point x="197" y="303" type="curve" smooth="yes"/>
-      <point x="129" y="167"/>
-      <point x="62" y="32"/>
-      <point x="-6" y="-104" type="curve"/>
-      <point x="-31" y="-110"/>
-      <point x="-23" y="-120"/>
-      <point x="12" y="-127" type="curve" smooth="yes"/>
-      <point x="48" y="-135"/>
-      <point x="95" y="-136"/>
-      <point x="119" y="-130" type="curve"/>
-      <point x="187" y="6"/>
-      <point x="255" y="141"/>
-      <point x="323" y="277" type="curve" smooth="yes"/>
-      <point x="390" y="413"/>
-      <point x="458" y="548"/>
+      <point x="487" y="658" type="curve"/>
+      <point x="501" y="679"/>
+      <point x="491" y="703"/>
+      <point x="463" y="714" type="curve" smooth="yes"/>
+      <point x="436" y="724"/>
+      <point x="404" y="716"/>
+      <point x="390" y="696" type="curve"/>
+      <point x="325" y="567"/>
+      <point x="260" y="438"/>
+      <point x="195" y="309" type="curve" smooth="yes"/>
+      <point x="130" y="180"/>
+      <point x="65" y="51"/>
+      <point x="0" y="-78" type="curve"/>
+      <point x="-14" y="-99"/>
+      <point x="-4" y="-123"/>
+      <point x="23" y="-134" type="curve" smooth="yes"/>
+      <point x="50" y="-144"/>
+      <point x="83" y="-136"/>
+      <point x="97" y="-116" type="curve"/>
+      <point x="162" y="13"/>
+      <point x="227" y="142"/>
+      <point x="292" y="271" type="curve" smooth="yes"/>
+      <point x="357" y="400"/>
+      <point x="422" y="529"/>
     </contour>
   </outline>
 </glyph>

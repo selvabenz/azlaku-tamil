@@ -16,6 +16,10 @@ Every outline is generated from skeleton coordinates written for this project
 
 ChangeLog
 ---------
+19 December 2026 (The Azlaku Tamil Project Authors) Azlaku Tamil version 0.300
+- Redrawn as a plain, legible monoline design: even stroke weight, wider
+  letters, no ball terminals. Replaces the high-contrast style of 0.200.
+
 19 December 2026 (The Azlaku Tamil Project Authors) Azlaku Tamil version 0.200
 - Restyled as a traditional high-contrast Tamil text face: thick stems, thin
   horizontals, ball terminals on loops and tails. Letter structure unchanged.

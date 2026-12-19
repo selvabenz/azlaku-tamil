@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="periodcentered" format="2">
-  <advance width="191"/>
+  <advance width="176"/>
   <unicode hex="00B7"/>
   <outline>
     <contour>
-      <point x="184" y="256" type="curve" smooth="yes"/>
-      <point x="184" y="284"/>
-      <point x="163" y="306"/>
-      <point x="138" y="306" type="curve" smooth="yes"/>
-      <point x="114" y="306"/>
-      <point x="93" y="284"/>
-      <point x="93" y="256" type="curve" smooth="yes"/>
-      <point x="93" y="229"/>
-      <point x="114" y="206"/>
-      <point x="138" y="206" type="curve" smooth="yes"/>
-      <point x="163" y="206"/>
-      <point x="184" y="229"/>
+      <point x="171" y="255" type="curve" smooth="yes"/>
+      <point x="171" y="280"/>
+      <point x="153" y="300"/>
+      <point x="131" y="300" type="curve" smooth="yes"/>
+      <point x="108" y="300"/>
+      <point x="90" y="280"/>
+      <point x="90" y="255" type="curve" smooth="yes"/>
+      <point x="90" y="230"/>
+      <point x="108" y="210"/>
+      <point x="131" y="210" type="curve" smooth="yes"/>
+      <point x="153" y="210"/>
+      <point x="171" y="230"/>
     </contour>
   </outline>
 </glyph>

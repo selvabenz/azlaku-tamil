@@ -299,11 +299,11 @@ def nnna(m):
 
 @cons("ja", 0x0B9C)
 def ja(m):
-    g = G(w=450, attach=(240, T, "free"), lsb=52, rsb=52)
+    g = G(w=450 * 1.2, attach=(240 * 1.2, T, "free"), lsb=52, rsb=52)
     g.strokes = [S([(130, 384, None, 0.78, 33), (84, 466, None), (190, 573, 0), (290, 455, 270), (160, 300, 205), (20, 160, 270),
                     (115, 25, 0), (235, 150, 55), (350, 292, 0), (442, 175, 270), (330, 15, 180),
-                    (215, -68, 250), (268, -168, 0), (348, -112, 90, 0.8, 30)], "rr")]
-    g.anchors = {"top": (200, 600)}
+                    (215, -68, 250), (268, -168, 0), (348, -112, 90, 0.8, 30)], "rr").shifted(sx=1.2)]
+    g.anchors = {"top": (240, 600)}
     return g
 
 
@@ -366,30 +366,39 @@ def _a_body():
     ]
 
 
+AW = 1.16   # அ ஆ are drawn on a narrow grid and widened
+AX = 490 * AW
+
+
+def _a_wide():
+    return [st.shifted(sx=AW) for st in _a_body()]
+
+
 @glyph(uname(0x0B85), 0x0B85)
 def a(m):
-    g = G(w=490)
-    g.strokes = _a_body() + [stem(490, T, -40)]
-    g.anchors = {"top": (245, 600)}
+    g = G(w=AX)
+    g.strokes = _a_wide() + [stem(AX, T, B)]
+    g.anchors = {"top": (AX / 2, 600)}
     return g
 
 
 @glyph(uname(0x0B86), 0x0B86)
 def aa(m):
-    g = G(w=545, rsb=42)
-    g.strokes = _a_body() + [
-        stem(490, T, 60, "sb"),
-        S([(490, 80, 270), (428, -92, 255), (505, -208, 0), (600, -120, 90), (584, -55, None, 1, 30)], "br"),
+    g = G(w=AX + 55, rsb=42)
+    d = AX - 490
+    g.strokes = _a_wide() + [
+        stem(AX, T, 60, "sb"),
+        S([(490 + d, 80, 270), (428 + d, -92, 255), (505 + d, -208, 0), (600 + d, -120, 90), (584 + d, -55, None, 1, 30)], "br"),
     ]
     return g
 
 
 @glyph(uname(0x0B87), 0x0B87)
 def i(m):
-    g = G(w=500, lsb=52, rsb=52)
+    g = G(w=495 * 1.16, lsb=30, rsb=52)
     g.strokes = [S([(150, 395, None, 0.8, 32), (262, 492, 0), (374, 388, 270), (265, 188, 232), (140, 32, 180, 0.9),
                     (35, 160, 90), (35, 450, 90), (265, 722, 0), (495, 450, 270), (495, 160, 270),
-                    (390, 32, 180, 0.9), (265, 188, 128), (168, 296, None, 0.8, 30)], "rr")]
+                    (390, 32, 180, 0.9), (265, 188, 128), (168, 296, None, 0.8, 30)], "rr").shifted(dx=-35 * 1.16, sx=1.16)]
     return g
 
 
@@ -442,13 +451,19 @@ def ee(m):
 
 @glyph(uname(0x0B90), 0x0B90)
 def ai(m):
-    g = G(w=430, lsb=52, rsb=52)
+    g = G(w=430 * 1.24, lsb=52, rsb=52)
+    g.strokes = [st.shifted(sx=1.24) for st in _ai_body()]
+    return g
+
+
+def _ai_body():
+    g = G(w=430)
     g.strokes = [
         S([(130, 384, None, 0.78, 33), (84, 466, None), (190, 573, 0), (290, 452, 270), (155, 292, 205), (20, 150, 270),
            (110, -40, 0), (203, 90, 85), (208, 200)], "rr"),
         S([(208, 200), (228, 60, 285), (322, -40, 0), (422, 95, 90), (362, 228, 165), (300, 180, None, 0.8, 30)], "rr"),
     ]
-    return g
+    return g.strokes
 
 
 def _o(m, loop=False, sx=1.0):
@@ -699,7 +714,7 @@ def d7(m):
 
 @glyph(uname(0x0BEE), 0x0BEE)
 def d8(m):
-    return G(w=490, strokes=a(m).strokes)
+    return G(w=AX, strokes=a(m).strokes)
 
 
 @glyph(uname(0x0BF0), 0x0BF0)

@@ -217,7 +217,7 @@ def index_html():
          "<h1>அழகுத் தமிழ்</h1>",
          '<p class="lede">Azlaku Tamil is an original, open-source Tamil typeface family: a calm upright for reading, '
          'a flowing italic for emphasis, in two weights and two widths. <span class="it">யாதும் ஊரே; யாவரும் கேளிர்.</span></p>',
-         '<p class="cap">SIL Open Font License 1.1 · version 0.200 · Unicode Tamil U+0B80–0BFF, basic Latin</p>',
+         '<p class="cap">SIL Open Font License 1.1 · version 0.300 · Unicode Tamil U+0B80–0BFF, basic Latin</p>',
          "<h2>Try it</h2>",
          '<div class="controls"><label>Weight <input id="w" type="range" min="400" max="700" value="400"></label>'
          '<label>Width <input id="d" type="range" min="80" max="100" value="100"></label>'

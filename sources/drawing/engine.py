@@ -128,6 +128,8 @@ def hobby(points, dirs, closed=False):
 # Masters
 # --------------------------------------------------------------------------
 
+BALLS = False      # ball terminals (off: plain rounded stroke ends)
+TAMIL_SX = 1.16    # Tamil letters are drawn on a narrow grid and widened here
 REF_B = 30.0   # half thickness of a horizontal stroke in skeleton space
 REF_A = 38.0
 
@@ -187,10 +189,10 @@ class Master:
 def make_masters():
     out = {}
     base = [
-        ("Regular", dict(a=43, b=15, sx=1.0, sb=1.0, thin=1.0, wght=400, wdth=100)),
-        ("Bold", dict(a=66, b=23, sx=1.12, sb=0.85, thin=1.5, wght=700, wdth=100)),
-        ("NarrowRegular", dict(a=39, b=14, sx=0.76, sb=0.80, thin=1.0, wght=400, wdth=80)),
-        ("NarrowBold", dict(a=55, b=20, sx=0.86, sb=0.68, thin=1.7, wght=700, wdth=80)),
+        ("Regular", dict(a=33, b=29, sx=1.0, sb=1.0, thin=1.0, wght=400, wdth=100)),
+        ("Bold", dict(a=54, b=43, sx=1.08, sb=0.85, thin=1.5, wght=700, wdth=100)),
+        ("NarrowRegular", dict(a=31, b=27.5, sx=0.78, sb=0.80, thin=1.0, wght=400, wdth=80)),
+        ("NarrowBold", dict(a=47, b=38, sx=0.86, sb=0.68, thin=1.7, wght=700, wdth=80)),
     ]
     for name, kw in base:
         out[name] = Master(name=name, **kw)
@@ -369,7 +371,7 @@ def expand(stroke: S, m: Master, zone: str, xf):
 
     balls = []
     for kn in stroke.knots:
-        if len(kn) > 4 and kn[4]:
+        if BALLS and len(kn) > 4 and kn[4]:
             balls.append(dot_contour(Dot(kn[0], kn[1], kn[4]), m, xf))
     first, last = pieces[0], pieces[-1]
     contour = list(left)
@@ -408,7 +410,7 @@ def build(g: G, m: Master):
         x0 = 0.0
     else:
         x0 = g.lsb * m.sb + a
-    sx = 1.0 if g.fixed else m.sx
+    sx = 1.0 if g.fixed else m.sx * (TAMIL_SX if g.zone == "tamil" else 1.0)
 
     def xf(x, y):
         Y, jy = m.ymap(y, g.zone)

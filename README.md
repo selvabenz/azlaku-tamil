@@ -1,6 +1,6 @@
 # Azlaku Tamil · அழகுத் தமிழ்
 
-An original, open-source Unicode Tamil typeface family in the manner of classic Tamil text faces: thick upright stems, thin top bars and ball terminals in the loops. Upright by default, with a flowing 9.5° italic, in two weights and two widths.
+An original, open-source Unicode Tamil typeface family with plain, legible letterforms: even stroke weight, open counters and rounded stroke ends. Upright by default, with a flowing 9.5° italic, in two weights and two widths.
 
 ![Azlaku Tamil specimen](docs/specimen.png)
 
@@ -9,7 +9,7 @@ An original, open-source Unicode Tamil typeface family in the manner of classic 
 - **Download:** [latest release](https://github.com/selvabenz/azlaku-tamil/releases/latest)
 - **License:** [SIL Open Font License 1.1](OFL.txt). "Azlaku Tamil" and "அழகுத் தமிழ்" are Reserved Font Names.
 
-> **Status: version 0.200, a pre-release.** The family is complete and shapes correctly, but the letterforms have not yet been reviewed by a professional Tamil type designer or tested in print production. See [Known limitations](#known-limitations) before using it for published work.
+> **Status: version 0.300, a pre-release.** The family is complete and shapes correctly, but the letterforms have not yet been reviewed by a professional Tamil type designer or tested in print production. See [Known limitations](#known-limitations) before using it for published work.
 
 ## The family
 
@@ -115,7 +115,7 @@ body { font-family: "Azlaku Tamil", sans-serif; }
 
 ## How it is made
 
-No outline in this family was traced or copied from another font. Each glyph is a *skeleton*: a few hand-written centre-line knots joined by smooth splines, stored as Python in [`sources/drawing/glyphs`](sources/drawing/glyphs). The engine in [`sources/drawing/engine.py`](sources/drawing/engine.py) sweeps a broad flat pen (wide horizontally, thin vertically) along each skeleton to make the outline. The weight is in the pen, not the skeleton, so:
+No outline in this family was traced or copied from another font. Each glyph is a *skeleton*: a few hand-written centre-line knots joined by smooth splines, stored as Python in [`sources/drawing/glyphs`](sources/drawing/glyphs). The engine in [`sources/drawing/engine.py`](sources/drawing/engine.py) sweeps a nearly round pen along each skeleton to make the outline. The weight is in the pen, not the skeleton, so:
 
 - Bold thickens the pen and thins it where strokes and loops join;
 - Narrow condenses the skeleton but keeps the stem weight, with slightly lighter horizontals;
@@ -157,8 +157,8 @@ The tests shape with HarfBuzz through `uharfbuzz`. If the `hb-shape` command is 
 - **Not yet reviewed by a type designer.** The shapes follow standard modern Tamil structure and were checked visually at every stage, but curves, proportions and spacing have not had expert refinement.
 - **Calendar and accounting signs ௳–௺ and ௐ are first drafts.**
 - **Bold at Narrow width is dense** in the multi-loop letters (ண, ஷ, ௵). They stay distinct but are tighter than the other styles.
-- **Hairlines are thin.** Horizontal strokes are 30 units in Regular; check them in print below 9 pt.
-- **Latin is secondary.** It shares the high-contrast pen but has had less attention than the Tamil.
+- **Plain monoline design.** Stroke contrast is low and all terminals are rounded.
+- **Some letters need more work.** இ, ஷ and ழ are the weakest shapes.
 - **Spacing is rule-based** with a small set of kerning pairs. Figures in the Narrow styles are too widely spaced.
 - **No TrueType hinting.** Rendering relies on the system rasteriser, which is fine on macOS, modern Windows (DirectWrite) and high-density screens, and softer on old low-resolution Windows GDI.
 - **Limited app testing.** Shaping is tested with HarfBuzz, and spot-checked in Word for Microsoft 365 on Windows. macOS/iOS (CoreText) and InDesign are untested.

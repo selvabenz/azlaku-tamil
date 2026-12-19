@@ -31,7 +31,7 @@ MASTER_DIR = os.path.join(SRC, "masters")
 
 FAMILY = "Azlaku Tamil"
 FAMILY_TA = "அழகுத் தமிழ்"
-VERSION = (0, 200)
+VERSION = (0, 300)
 COPYRIGHT = "Copyright 2026 The Azlaku Tamil Project Authors (https://github.com/selvabenz/azlaku-tamil)"
 LICENSE = ("This Font Software is licensed under the SIL Open Font License, Version 1.1. "
            "This license is available with a FAQ at: https://openfontlicense.org")

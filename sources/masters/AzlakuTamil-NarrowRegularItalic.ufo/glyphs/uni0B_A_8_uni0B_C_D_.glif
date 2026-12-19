@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0BA8_uni0BCD" format="2">
-  <advance width="508"/>
-  <anchor x="230" y="-142" name="bottom"/>
+  <advance width="556"/>
+  <anchor x="255" y="-140" name="bottom"/>
   <outline>
     <component base="uni0BA8"/>
-    <component base="uni0BCD" xOffset="405"/>
+    <component base="uni0BCD" xOffset="457"/>
   </outline>
 </glyph>
